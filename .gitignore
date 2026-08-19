@@ -1,0 +1,33 @@
+# source videos and derived pixels are never committed
+videos/
+*.mp4
+*.mkv
+*.webm
+240P_frames/
+frames/
+jsons/
+gt/
+raw_labels/
+.hf_staging/
+shot_pyscenedetect/
+
+# generated annotations - rebuild with `make anno-types` (see annotations/README.md)
+annotations/**/*.ndjson
+annotations/**/vid2idx.json
+
+# run artifacts
+*_summary.csv
+moviechat1k_verify_report.csv
+redownload_failed.sh
+.moviechat_verify_cache.json
+*.tmp
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# os
+.DS_Store

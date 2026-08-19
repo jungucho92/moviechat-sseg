@@ -1,0 +1,71 @@
+# Data license
+
+## What this covers
+
+The **MovieChat-SSeg annotations and metadata** created by the authors of this
+repository:
+
+```
+data/shot/*.txt
+data/scene/*.txt
+data/metadata/video_ids.txt
+data/metadata/video_manifest.json
+data/metadata/video_type.csv
+data/metadata/video_meta.csv
+data/metadata/stats.json
+data/SHA256SUMS
+annotations/**
+```
+
+These files are licensed under the
+
+**Creative Commons Attribution 4.0 International License (CC BY 4.0)**
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary: https://creativecommons.org/licenses/by/4.0/
+
+You are free to share and adapt this material, including commercially, provided you
+give appropriate credit. Attribution should cite:
+
+> Jungu Cho, Seong Jong Ha, Hae-Gon Jeon.
+> *Video Scene Segmentation with Genre and Duration Signals.*
+> International Conference on Learning Representations (ICLR), 2026, pp. 38453-38479.
+
+The annotations consist of integer frame and shot indices and derived statistics. They
+contain no video frames, no audio, no subtitles and no other copyrightable content from
+the underlying videos.
+
+## What this does NOT cover
+
+### The MovieChat-1K videos
+
+**This repository does not distribute any video.** The `.mp4` files that the annotations
+refer to are obtained separately from the MovieChat-1K dataset:
+
+- https://huggingface.co/datasets/Enxin/MovieChat-1K_train (gated)
+- https://huggingface.co/datasets/Enxin/MovieChat-1K-test
+
+Neither this license nor the MIT license in `LICENSE` grants any right in those videos.
+The videos are excerpts of third-party films, television series and documentaries and
+remain subject to the rights of their respective copyright holders and to whatever terms
+the MovieChat-1K authors impose, including the access conditions of the gated
+`MovieChat-1K_train` repository. At the time of writing MovieChat-1K declares no license
+on the Hugging Face Hub, so **you must satisfy yourself that your intended use of the
+videos is lawful in your jurisdiction**. Typical academic use relies on the research and
+quotation exceptions of the applicable copyright law; that assessment is your
+responsibility, not ours.
+
+Do not redistribute the videos, the extracted keyframes, or any other derivative that
+reproduces the audiovisual content, under the terms of this license.
+
+### Third-party code
+
+`tools/` interoperates with, but does not include, PySceneDetect (BSD-3-Clause),
+OpenCV (Apache-2.0), Pillow (MIT-CMU), huggingface_hub (Apache-2.0) and the BaSSL
+annotation format (Apache-2.0, https://github.com/kakaobrain/bassl). Each remains under
+its own license.
+
+## Disclaimer
+
+The annotations are provided "as is", without warranty of any kind. The authors accept no
+liability for any claim arising from the use of this material or of the underlying videos.

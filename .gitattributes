@@ -1,0 +1,17 @@
+# The annotations are parsed by whitespace-splitting each line, so a checkout that
+# rewrites line endings would silently change every file. Pin LF everywhere.
+*.txt      text eol=lf
+*.ndjson   text eol=lf
+*.json     text eol=lf
+*.csv      text eol=lf
+*.py       text eol=lf
+*.md       text eol=lf
+*.cff      text eol=lf
+Makefile   text eol=lf
+
+# never treat annotation data as binary in diffs
+data/shot/*.txt   diff
+data/scene/*.txt  diff
+
+# generated, and gitignored anyway
+data/metadata/stats.json linguist-generated=true

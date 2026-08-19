@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+title: "MovieChat-SSeg: Scene Segmentation Annotations for MovieChat-1K"
+message: "If you use this dataset, please cite the ICLR 2026 paper below."
+type: dataset
+authors:
+  - given-names: Jungu
+    family-names: Cho
+  - given-names: Seong Jong
+    family-names: Ha
+  - given-names: Hae-Gon
+    family-names: Jeon
+version: "1.0.0"
+date-released: "2026-01-01"
+license: CC-BY-4.0
+license-url: "https://creativecommons.org/licenses/by/4.0/"
+keywords:
+  - video scene segmentation
+  - long video understanding
+  - MovieChat-1K
+preferred-citation:
+  type: conference-paper
+  title: "Video Scene Segmentation with Genre and Duration Signals"
+  authors:
+    - given-names: Jungu
+      family-names: Cho
+    - given-names: Seong Jong
+      family-names: Ha
+    - given-names: Hae-Gon
+      family-names: Jeon
+  collection-title: "International Conference on Learning Representations"
+  year: 2026
+  start: 38453
+  end: 38479
+  url: "https://proceedings.iclr.cc/paper_files/paper/2026/file/40dafa6e0b8dbfb9f86272b52cc08a5d-Paper-Conference.pdf"
+references:
+  - type: article
+    title: "MovieChat: From Dense Token to Sparse Memory for Long Video Understanding"
+    year: 2024
+    authors:
+      - family-names: Song
+        given-names: Enxin
+  - type: conference-paper
+    title: "BaSSL: Boundary-aware Self-Supervised Learning for Video Scene Segmentation"
+    year: 2022
+    authors:
+      - family-names: Mun
+        given-names: Jonghwan

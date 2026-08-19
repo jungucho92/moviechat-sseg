@@ -1,0 +1,190 @@
+{
+ "all": {
+  "videos": 1000,
+  "shots": 116442,
+  "scenes": 7830,
+  "shots_per_video": {
+   "n": 1000,
+   "total": 116442,
+   "mean": 116.44,
+   "median": 115.5,
+   "min": 12,
+   "max": 332,
+   "p10": 58,
+   "p90": 177
+  },
+  "scenes_per_video": {
+   "n": 1000,
+   "total": 7830,
+   "mean": 7.83,
+   "median": 7.0,
+   "min": 1,
+   "max": 38,
+   "p10": 4,
+   "p90": 13
+  },
+  "shots_per_scene": {
+   "n": 7830,
+   "total": 116442,
+   "mean": 14.87,
+   "median": 9.0,
+   "min": 1,
+   "max": 204,
+   "p10": 2,
+   "p90": 34
+  },
+  "shot_length_frames": {
+   "n": 116442,
+   "total": 11050957,
+   "mean": 94.91,
+   "median": 64.0,
+   "min": 1,
+   "max": 6872,
+   "p10": 26,
+   "p90": 181
+  },
+  "boundary_ratio": 0.0672,
+  "total_hours": null
+ },
+ "movie": {
+  "videos": 531,
+  "shots": 63437,
+  "scenes": 4769,
+  "shots_per_video": {
+   "n": 531,
+   "total": 63437,
+   "mean": 119.47,
+   "median": 118,
+   "min": 12,
+   "max": 332,
+   "p10": 55,
+   "p90": 184
+  },
+  "scenes_per_video": {
+   "n": 531,
+   "total": 4769,
+   "mean": 8.98,
+   "median": 8,
+   "min": 1,
+   "max": 38,
+   "p10": 4,
+   "p90": 14
+  },
+  "shots_per_scene": {
+   "n": 4769,
+   "total": 63437,
+   "mean": 13.3,
+   "median": 8,
+   "min": 1,
+   "max": 177,
+   "p10": 2,
+   "p90": 30
+  },
+  "shot_length_frames": {
+   "n": 63437,
+   "total": 6018454,
+   "mean": 94.87,
+   "median": 60,
+   "min": 1,
+   "max": 6872,
+   "p10": 25,
+   "p90": 185
+  },
+  "boundary_ratio": 0.0752,
+  "total_hours": null
+ },
+ "documentary": {
+  "videos": 217,
+  "shots": 19531,
+  "scenes": 1260,
+  "shots_per_video": {
+   "n": 217,
+   "total": 19531,
+   "mean": 90.0,
+   "median": 89,
+   "min": 27,
+   "max": 163,
+   "p10": 49,
+   "p90": 131
+  },
+  "scenes_per_video": {
+   "n": 217,
+   "total": 1260,
+   "mean": 5.81,
+   "median": 6,
+   "min": 2,
+   "max": 17,
+   "p10": 3,
+   "p90": 8
+  },
+  "shots_per_scene": {
+   "n": 1260,
+   "total": 19531,
+   "mean": 15.5,
+   "median": 12.0,
+   "min": 1,
+   "max": 82,
+   "p10": 4,
+   "p90": 32
+  },
+  "shot_length_frames": {
+   "n": 19531,
+   "total": 2427284,
+   "mean": 124.28,
+   "median": 95,
+   "min": 1,
+   "max": 3838,
+   "p10": 43,
+   "p90": 223
+  },
+  "boundary_ratio": 0.0645,
+  "total_hours": null
+ },
+ "tvseries": {
+  "videos": 252,
+  "shots": 33474,
+  "scenes": 1801,
+  "shots_per_video": {
+   "n": 252,
+   "total": 33474,
+   "mean": 132.83,
+   "median": 131.0,
+   "min": 39,
+   "max": 236,
+   "p10": 88,
+   "p90": 184
+  },
+  "scenes_per_video": {
+   "n": 252,
+   "total": 1801,
+   "mean": 7.15,
+   "median": 6.0,
+   "min": 1,
+   "max": 29,
+   "p10": 3,
+   "p90": 12
+  },
+  "shots_per_scene": {
+   "n": 1801,
+   "total": 33474,
+   "mean": 18.59,
+   "median": 11,
+   "min": 1,
+   "max": 204,
+   "p10": 2,
+   "p90": 44
+  },
+  "shot_length_frames": {
+   "n": 33474,
+   "total": 2605219,
+   "mean": 77.83,
+   "median": 55.0,
+   "min": 1,
+   "max": 3298,
+   "p10": 24,
+   "p90": 147
+  },
+  "boundary_ratio": 0.0538,
+  "total_hours": null
+ }
+}

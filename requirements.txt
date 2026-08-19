@@ -1,0 +1,14 @@
+# annotation tooling only (tools/extract_scene_labels.py, make_bassl_anno.py,
+# validate_release.py, dataset_stats.py) needs nothing beyond the standard library.
+
+# stage 1: downloading and verifying the source videos
+huggingface_hub>=0.23
+
+# stage 2: shot detection and keyframe extraction
+scenedetect[opencv]<0.8
+opencv-python>=4.5
+pillow>=9.0
+tqdm>=4.60
+
+# optional, only for --check ffprobe in verify_moviechat1k.py:
+#   system package ffmpeg
