@@ -1,5 +1,13 @@
 # Data license
 
+This repository is covered by two licenses:
+
+| what | license | file |
+|---|---|---|
+| source code in `tools/` and the documentation | MIT | `LICENSE` |
+| annotations and metadata | CC BY 4.0 | this file |
+| the MovieChat-1K videos | not covered, not distributed | &mdash; |
+
 ## What this covers
 
 The **MovieChat-SSeg annotations and metadata** created by the authors of this
@@ -13,7 +21,6 @@ data/metadata/video_manifest.json
 data/metadata/video_type.csv
 data/metadata/video_meta.csv
 data/metadata/stats.json
-data/SHA256SUMS
 annotations/**
 ```
 
@@ -57,6 +64,11 @@ responsibility, not ours.
 
 Do not redistribute the videos, the extracted keyframes, or any other derivative that
 reproduces the audiovisual content, under the terms of this license.
+
+### The code in `tools/`
+
+The scripts are under the MIT license in `LICENSE`. That license covers the code only; it
+grants no rights in the annotations, and none in the videos.
 
 ### Third-party code
 

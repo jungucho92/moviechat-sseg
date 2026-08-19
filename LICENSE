@@ -19,16 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-SCOPE
-
-This license applies ONLY to the source code in `tools/` and to the
-documentation in this repository.
-
-  * The annotations and metadata under `data/` and `annotations/` are covered
-    by `LICENSE-DATA` (CC BY 4.0), not by this license.
-
-  * The MovieChat-1K videos are NOT covered by this license and are NOT
-    distributed by this repository. See `LICENSE-DATA` for details.
